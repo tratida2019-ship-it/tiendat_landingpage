@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đào tạo AI Viettel | Hướng dẫn tạo Slide cơ bản & nâng cao</title>
+    <meta name="description" content="Chương trình đào tạo nội bộ về AI dành cho CBCNV Viettel/VTNet - Tối ưu hiệu suất và khung năng lực.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        viettelRed: '#EE0033',
+                        darkText: '#1A1A1A',
+                        lightGray: '#F5F5F5'
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .btn-hover:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(238, 0, 51, 0.4); transition: all 0.3s ease; }
+        .gradient-bg { background: linear-gradient(135deg, #1A1A1A 0%, #333333 100%); }
+    </style>
+</head>
+<body class="bg-white text-darkText">
+
+    <!-- SECTION 01: NAVIGATION BAR -->
+    <nav class="fixed w-full z-50 glass border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="text-viettelRed font-extrabold text-2xl tracking-tighter">VIETTEL <span class="text-darkText font-light text-xl">VTNet</span></div>
+                </div>
+                <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase">
+                    <a href="#about" class="hover:text-viettelRed transition">Thông tin</a>
+                    <a href="#content" class="hover:text-viettelRed transition">Nội dung</a>
+                    <a href="#logistics" class="hover:text-viettelRed transition">Quyền lợi</a>
+                    <a href="#register" class="bg-viettelRed text-white px-6 py-2 rounded-full btn-hover">Đăng ký ngay</a>
+                </div>
+                <div class="md:hidden text-viettelRed text-2xl italic font-bold">Menu</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 02: HERO SECTION -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="inline-block py-1 px-4 rounded-full bg-red-100 text-viettelRed font-bold text-xs mb-4 uppercase tracking-widest">Chương trình Đào tạo Nội bộ</span>
+                <h1 class="text-4xl lg:text-6xl font-extrabold leading-tight mb-6">HƯỚNG DẪN TẠO SLIDE BẰNG <span class="text-viettelRed">AI</span> CƠ BẢN & NÂNG CAO</h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">Trang bị kỹ năng sử dụng công cụ AI để thiết kế slide chuyên nghiệp và tối ưu hiệu suất làm việc hàng ngày dành riêng cho CBCNV Viettel.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#register" class="bg-viettelRed text-white px-8 py-4 rounded-lg font-bold text-center btn-hover">Đăng ký tham gia ngay</a>
+                    <a href="#content" class="border-2 border-darkText px-8 py-4 rounded-lg font-bold text-center hover:bg-darkText hover:text-white transition">Xem lộ trình</a>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <div class="absolute -top-10 -left-10 w-64 h-64 bg-red-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+                <img src="https://img.freepik.com/free-vector/artificial-intelligence-concept-illustration_114360-7004.jpg" alt="AI Assistant" class="relative z-10 rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 03: KEY BENEFITS -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+            <h2 class="text-3xl font-bold uppercase" data-aos="fade-up">Tại sao bạn không nên bỏ lỡ?</h2>
+            <div class="w-20 h-1 bg-viettelRed mx-auto mt-4"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10">
+            <div class="p-8 border-b-4 border-viettelRed shadow-lg rounded-xl hover:shadow-2xl transition" data-aos="zoom-in" data-aos-delay="100">
+                <div class="text-viettelRed mb-6">
+                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Đáp ứng Khung năng lực</h3>
+                <p class="text-gray-600 italic">Nhận chứng nhận hoàn thành và bổ sung trực tiếp vào hồ sơ năng lực (KNL).</p>
+            </div>
+            <div class="p-8 border-b-4 border-viettelRed shadow-lg rounded-xl hover:shadow-2xl transition" data-aos="zoom-in" data-aos-delay="200">
+                <div class="text-viettelRed mb-6">
+                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Làm chủ bộ công cụ AI</h3>
+                <p class="text-gray-600 italic">Sử dụng thành thạo Claude, Gemini, Canva và các AI tạo hình ảnh hàng đầu.</p>
+            </div>
+            <div class="p-8 border-b-4 border-viettelRed shadow-lg rounded-xl hover:shadow-2xl transition" data-aos="zoom-in" data-aos-delay="300">
+                <div class="text-viettelRed mb-6">
+                    <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Tối ưu hiệu suất</h3>
+                <p class="text-gray-600 italic">Rút ngắn 70% thời gian soạn thảo báo cáo, công văn và thiết kế Landing Page.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 04: COURSE CONTENT -->
+    <section id="content" class="py-24 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up uppercase">NỘI DUNG CHƯƠNG TRÌNH</h2>
+            
+            <div class="space-y-4">
+                <div class="bg-white rounded-lg shadow p-6 border-l-8 border-viettelRed" data-aos="fade-left">
+                    <h4 class="text-xl font-bold text-viettelRed mb-2">Phần 1: Cấp độ Cơ bản</h4>
+                    <ul class="list-disc ml-5 space-y-2 text-gray-700 font-medium">
+                        <li>Tối ưu hóa cấu trúc Slide tài liệu chuẩn.</li>
+                        <li>Quy chuẩn nhận diện thương hiệu Viettel trong thiết kế.</li>
+                        <li>Prompt Engineering cơ bản cho trình chiếu.</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6 border-l-8 border-darkText" data-aos="fade-left" data-aos-delay="200">
+                    <h4 class="text-xl font-bold text-darkText mb-2">Phần 2: Cấp độ Nâng cao</h4>
+                    <ul class="list-disc ml-5 space-y-2 text-gray-700 font-medium">
+                        <li>Kỹ năng Claude chuyên sâu: Xử lý dữ liệu phức tạp.</li>
+                        <li>Thực hành thiết kế Landing Page thực tế từ AI.</li>
+                        <li>Tích hợp AI vào quy trình làm việc nhóm tại VTNet.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 05: LOGISTICS -->
+    <section id="logistics" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-6">
+            <div class="bg-red-50 p-6 rounded-2xl text-center" data-aos="flip-left">
+                <div class="text-viettelRed text-3xl mb-4 flex justify-center">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h5 class="font-bold uppercase mb-2">Thời gian</h5>
+                <p class="text-sm">08:00 – 12:00<br>Thứ Tư 20/05/2026</p>
+            </div>
+            <div class="bg-red-50 p-6 rounded-2xl text-center" data-aos="flip-left" data-aos-delay="100">
+                <div class="text-viettelRed text-3xl mb-4 flex justify-center">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                </div>
+                <h5 class="font-bold uppercase mb-2">Địa điểm</h5>
+                <p class="text-sm">Tầng G – Tòa nhà Thái Bình<br>(Online qua Zoom)</p>
+            </div>
+            <div class="bg-red-50 p-6 rounded-2xl text-center" data-aos="flip-left" data-aos-delay="200">
+                <div class="text-viettelRed text-3xl mb-4 flex justify-center">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <h5 class="font-bold uppercase mb-2">Yêu cầu</h5>
+                <p class="text-sm">Mang laptop & chuẩn bị sẵn tài khoản AI.</p>
+            </div>
+            <div class="bg-red-50 p-6 rounded-2xl text-center" data-aos="flip-left" data-aos-delay="300">
+                <div class="text-viettelRed text-3xl mb-4 flex justify-center">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </div>
+                <h5 class="font-bold uppercase mb-2">Giảng viên</h5>
+                <p class="text-sm font-bold">Đ/c Trần Tiến Đạt</p>
+                <p class="text-xs text-gray-500">Chuyên gia Giải pháp AI</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 06: TESTIMONIALS -->
+    <section class="py-20 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="text-2xl italic font-light leading-relaxed">"AI không thay thế con người, nhưng người dùng AI sẽ thay thế những người không dùng AI. Khóa học này là bước đệm để CBCNV bứt phá giới hạn hiện tại."</p>
+            <div class="mt-6 font-bold text-viettelRed">— Ban Giám Đốc VTNet</div>
+        </div>
+    </section>
+
+    <!-- SECTION 07: FINAL CTA -->
+    <section id="register" class="py-24 bg-viettelRed text-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-extrabold mb-6" data-aos="fade-up">SẴN SÀNG LÀM CHỦ AI VÀ BỨT PHÁ HIỆU SUẤT?</h2>
+            <p class="text-xl mb-10 opacity-90" data-aos="fade-up" data-aos-delay="100">Hạn cuối đăng ký: <span class="bg-white text-viettelRed px-3 py-1 rounded-md font-bold">10/06/2026</span></p>
+            <button class="bg-white text-viettelRed px-12 py-5 rounded-full font-extrabold text-xl shadow-2xl hover:scale-110 transition duration-300">ĐIỀN FORM ĐĂNG KÝ NGAY</button>
+        </div>
+    </section>
+
+    <!-- SECTION 08: FOOTER -->
+    <footer class="py-12 bg-darkText text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="text-white font-bold mb-4">LIÊN HỆ HỖ TRỢ</div>
+            <p class="mb-2">Đ/c Nguyễn Thị Long – Phòng Nhân sự</p>
+            <p class="mb-2">Điện thoại: 0989 208 017 | Email: dphh@viettel.com.vn</p>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-xs">
+                &copy; 2026 VIETTEL VTNET. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
